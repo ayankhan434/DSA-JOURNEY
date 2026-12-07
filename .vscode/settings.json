@@ -4,6 +4,10 @@
         "*.tsx": "typescript",
         "*.py": "chatagent",
         "random": "cpp",
-        "iostream": "cpp"
+        "iostream": "cpp",
+        "hash_map": "cpp",
+        "bitset": "cpp",
+        "chrono": "cpp",
+        "algorithm": "cpp"
     }
 }
